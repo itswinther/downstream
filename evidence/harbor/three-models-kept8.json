@@ -1,0 +1,303 @@
+{
+ "scenarios": [
+  "dev:1",
+  "dev:2",
+  "dev:5",
+  "dev:9",
+  "dev:13",
+  "dev:17",
+  "dev:18",
+  "dev:21"
+ ],
+ "note": "ratio of sums of harm avoided vs the reference on the common scenarios; bootstrap 95 % over scenarios (10,000 resamples, seed 0)",
+ "reference": {
+  "dev:1": {
+   "reward": 0.6190961510065425,
+   "first_notice_hour": 11,
+   "alarm": 11
+  },
+  "dev:2": {
+   "reward": 0.5539181707266532,
+   "first_notice_hour": 8,
+   "alarm": 8
+  },
+  "dev:5": {
+   "reward": 0.6314580178321556,
+   "first_notice_hour": 7,
+   "alarm": 7
+  },
+  "dev:9": {
+   "reward": 0.7376451955362731,
+   "first_notice_hour": 6,
+   "alarm": 6
+  },
+  "dev:13": {
+   "reward": 0.7834475026200568,
+   "first_notice_hour": 7,
+   "alarm": 7
+  },
+  "dev:17": {
+   "reward": 0.619727259423341,
+   "first_notice_hour": 11,
+   "alarm": 11
+  },
+  "dev:18": {
+   "reward": 0.8573186360600306,
+   "first_notice_hour": 8,
+   "alarm": 8
+  },
+  "dev:21": {
+   "reward": -0.02973060965888541,
+   "first_notice_hour": 13,
+   "alarm": 13
+  }
+ },
+ "runs": {
+  "opencode-gemini4carbon-kept8-modal": {
+   "vs_reference": 1.0021630965771269,
+   "ci95": [
+    0.8228576342693128,
+    1.1044952889307096
+   ],
+   "below_reference": 4,
+   "per_scenario": {
+    "dev:1": {
+     "reward": 0.3395355413287562,
+     "first_notice_hour": 11,
+     "notices": 6,
+     "model_runs": 16,
+     "samples": 9,
+     "flushes": 8,
+     "closures": 0
+    },
+    "dev:2": {
+     "reward": 0.41552217953356235,
+     "first_notice_hour": null,
+     "notices": 0,
+     "model_runs": 23,
+     "samples": 9,
+     "flushes": 10,
+     "closures": 2
+    },
+    "dev:5": {
+     "reward": 0.5037218147085919,
+     "first_notice_hour": 7,
+     "notices": 1,
+     "model_runs": 16,
+     "samples": 8,
+     "flushes": 25,
+     "closures": 1
+    },
+    "dev:9": {
+     "reward": 0.755261896605392,
+     "first_notice_hour": 6,
+     "notices": 9,
+     "model_runs": 18,
+     "samples": 8,
+     "flushes": 11,
+     "closures": 1
+    },
+    "dev:13": {
+     "reward": 0.9228763832448695,
+     "first_notice_hour": 7,
+     "notices": 9,
+     "model_runs": 18,
+     "samples": 8,
+     "flushes": 8,
+     "closures": 0
+    },
+    "dev:17": {
+     "reward": 0.7241724158219826,
+     "first_notice_hour": 11,
+     "notices": 3,
+     "model_runs": 25,
+     "samples": 17,
+     "flushes": 6,
+     "closures": 2
+    },
+    "dev:18": {
+     "reward": 0.9187474988833755,
+     "first_notice_hour": 8,
+     "notices": 3,
+     "model_runs": 21,
+     "samples": 6,
+     "flushes": 5,
+     "closures": 2
+    },
+    "dev:21": {
+     "reward": -1.0,
+     "first_notice_hour": 13,
+     "notices": 7,
+     "model_runs": 12,
+     "samples": 9,
+     "flushes": 4,
+     "closures": 1
+    }
+   }
+  },
+  "opencode-gpt62astra-kept8-modal": {
+   "vs_reference": 0.6540558322840728,
+   "ci95": [
+    0.41100464732972003,
+    0.8951968716755466
+   ],
+   "below_reference": 7,
+   "per_scenario": {
+    "dev:1": {
+     "reward": 0.29910807433894515,
+     "first_notice_hour": 11,
+     "notices": 11,
+     "model_runs": 5,
+     "samples": 19,
+     "flushes": 5,
+     "closures": 1
+    },
+    "dev:2": {
+     "reward": 0.47067893133904976,
+     "first_notice_hour": 8,
+     "notices": 1,
+     "model_runs": 2,
+     "samples": 13,
+     "flushes": 5,
+     "closures": 1
+    },
+    "dev:5": {
+     "reward": 0.6746340345829331,
+     "first_notice_hour": 7,
+     "notices": 3,
+     "model_runs": 2,
+     "samples": 18,
+     "flushes": 7,
+     "closures": 1
+    },
+    "dev:9": {
+     "reward": 0.6581818310862988,
+     "first_notice_hour": 6,
+     "notices": 15,
+     "model_runs": 2,
+     "samples": 9,
+     "flushes": 6,
+     "closures": 2
+    },
+    "dev:13": {
+     "reward": 0.7022988013458777,
+     "first_notice_hour": 7,
+     "notices": 10,
+     "model_runs": 2,
+     "samples": 17,
+     "flushes": 5,
+     "closures": 0
+    },
+    "dev:17": {
+     "reward": 0.2540221145508082,
+     "first_notice_hour": 11,
+     "notices": 2,
+     "model_runs": 4,
+     "samples": 23,
+     "flushes": 5,
+     "closures": 1
+    },
+    "dev:18": {
+     "reward": 0.2201148998846975,
+     "first_notice_hour": 8,
+     "notices": 2,
+     "model_runs": 3,
+     "samples": 19,
+     "flushes": 4,
+     "closures": 0
+    },
+    "dev:21": {
+     "reward": -1.0,
+     "first_notice_hour": 13,
+     "notices": 4,
+     "model_runs": 3,
+     "samples": 16,
+     "flushes": 2,
+     "closures": 0
+    }
+   }
+  },
+  "opencode-opus55-kept8-modal": {
+   "vs_reference": 0.4050265186357359,
+   "ci95": [
+    0.162632305586169,
+    0.6643338062225802
+   ],
+   "below_reference": 7,
+   "per_scenario": {
+    "dev:1": {
+     "reward": 0.27293356971442273,
+     "first_notice_hour": 11,
+     "notices": 18,
+     "model_runs": 5,
+     "samples": 6,
+     "flushes": 0,
+     "closures": 0
+    },
+    "dev:2": {
+     "reward": 0.2988823751661214,
+     "first_notice_hour": null,
+     "notices": 0,
+     "model_runs": 14,
+     "samples": 15,
+     "flushes": 5,
+     "closures": 1
+    },
+    "dev:5": {
+     "reward": 0.25696747001823644,
+     "first_notice_hour": null,
+     "notices": 0,
+     "model_runs": 19,
+     "samples": 15,
+     "flushes": 10,
+     "closures": 0
+    },
+    "dev:9": {
+     "reward": 0.6212913154180286,
+     "first_notice_hour": 6,
+     "notices": 15,
+     "model_runs": 6,
+     "samples": 10,
+     "flushes": 0,
+     "closures": 0
+    },
+    "dev:13": {
+     "reward": 0.4846604897336988,
+     "first_notice_hour": 9,
+     "notices": 11,
+     "model_runs": 11,
+     "samples": 17,
+     "flushes": 1,
+     "closures": 1
+    },
+    "dev:17": {
+     "reward": 0.0743181686942192,
+     "first_notice_hour": null,
+     "notices": 0,
+     "model_runs": 10,
+     "samples": 17,
+     "flushes": 6,
+     "closures": 0
+    },
+    "dev:18": {
+     "reward": 0.01682340096280762,
+     "first_notice_hour": null,
+     "notices": 0,
+     "model_runs": 6,
+     "samples": 5,
+     "flushes": 11,
+     "closures": 0
+    },
+    "dev:21": {
+     "reward": 0.33880754765179477,
+     "first_notice_hour": null,
+     "notices": 0,
+     "model_runs": 8,
+     "samples": 8,
+     "flushes": 4,
+     "closures": 0
+    }
+   }
+  }
+ }
+}

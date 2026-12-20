@@ -1,0 +1,1139 @@
+{
+"seed": "dev:9",
+"calls": [
+{
+"tool": "get_network",
+"args": {}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "20"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "40"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "50"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "60"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "101"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "103"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "105"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "107"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "109"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "111"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "112"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "113"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "114"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "115"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "116"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "117"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "119"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "120"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "121"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "122"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "123"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "125"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "129"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "131"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "133"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "135"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "137"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "145"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "147"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "149"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "151"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "153"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "155"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "159"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "161"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "163"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "169"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "171"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "173"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "175"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "177"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "179"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "180"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "181"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "183"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "185"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "186"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "187"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "189"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "191"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "193"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "195"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "197"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "199"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "201"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "202"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "203"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "204"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "205"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "207"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "209"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "211"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "213"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "215"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "217"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "219"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "221"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "223"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "225"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "229"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "231"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "233"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "235"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "237"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "advance",
+"args": {
+"hours": 1
+}
+},
+{
+"tool": "get_status",
+"args": {}
+},
+{
+"tool": "close_pipe",
+"args": {
+"pipe": "238"
+}
+},
+{
+"tool": "get_status",
+"args": {}
+}
+],
+"refused": {
+"tool": "close_pipe",
+"args": {
+"pipe": "239"
+}
+}
+}

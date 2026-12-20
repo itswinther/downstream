@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="906" viewBox="0 0 1200 906" role="img" aria-labelledby="title desc"><title id="title">Downstream / one evaluation run</title><desc id="desc">The agent&#x27;s container calls the environment&#x27;s tools over MCP; the environment holds the hidden scenario and logs every call; a separate verifier replays the log in the real network and writes the reward.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#8c959f" stroke-width="1.5"/></marker></defs><style>text{font-family:Helvetica Neue,Helvetica,Arial,sans-serif;fill:#1f2328;font-size:18px}.heading{font-size:23px;font-weight:600}.sub{font-size:20px;font-weight:600}.title{font-size:24px;font-weight:500}.meta{fill:#59636e;font-size:17px}.code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;fill:#59636e}.label{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;letter-spacing:1px;fill:#59636e}</style><rect width="1200" height="906" fill="#ffffff"/>
+<text x="40" y="44" class="title" text-anchor="start">Downstream / one evaluation run</text>
+<text x="1160" y="44" class="label" text-anchor="end">HARBOR ON MODAL</text>
+<text x="40" y="86" class="label" text-anchor="start">INPUTS</text>
+<text x="128" y="86" class="meta" text-anchor="start">a seed (dev, or test under a secret WATER_SALT) · EPA Net3 · 40 years of field surveys</text>
+<rect x="40" y="120" width="1120" height="146" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="62" y="160" class="heading" text-anchor="start">Agent container</text>
+<text x="1138" y="160" class="code" text-anchor="end">OpenCode · any model</text>
+<text x="62" y="192" class="" text-anchor="start">Desk files: the network and 40 field surveys</text>
+<text x="62" y="216" class="meta" text-anchor="start">Python sandbox: numpy, scipy, networkx</text>
+<text x="62" y="240" class="meta" text-anchor="start">No simulator, no internet except model APIs</text>
+<rect x="40" y="362" width="1120" height="286" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="62" y="402" class="heading" text-anchor="start">Environment service</text>
+<text x="1138" y="402" class="code" text-anchor="end">MCP</text>
+<text x="62" y="428" class="code" text-anchor="start">water.mcp_server</text>
+<rect x="62" y="466" width="528" height="128" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="80" y="500" class="sub" text-anchor="start">Episode</text>
+<text x="80" y="524" class="code" text-anchor="start">water.env</text>
+<text x="80" y="550" class="meta" text-anchor="start">clock, 2 crews, lab delay</text>
+<text x="80" y="572" class="meta" text-anchor="start">hidden source and field state</text>
+<rect x="610" y="466" width="528" height="128" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="628" y="500" class="sub" text-anchor="start">World</text>
+<text x="628" y="524" class="code" text-anchor="start">water.world</text>
+<text x="628" y="550" class="meta" text-anchor="start">Net3 on EPANET via WNTR</text>
+<text x="628" y="572" class="meta" text-anchor="start">the records&#x27; model for run_model</text>
+<text x="62" y="628" class="meta" text-anchor="start">13 tools · every call logged</text>
+<rect x="40" y="744" width="1120" height="122" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.3"/>
+<text x="62" y="784" class="heading" text-anchor="start">Verifier</text>
+<text x="1138" y="784" class="code" text-anchor="end">separate container</text>
+<text x="62" y="810" class="code" text-anchor="start">env.replay</text>
+<text x="62" y="834" class="" text-anchor="start">Replays the call log in the real network</text>
+<text x="62" y="858" class="meta" text-anchor="start">reward = max(-1, share of the harm avoided)</text>
+<path d="M600 266 V362" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="622" y="310" class="code" text-anchor="start">tool calls</text>
+<text x="622" y="334" class="meta" text-anchor="start">MCP over HTTP</text>
+<path d="M600 648 V744" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="5 5"/>
+<text x="622" y="692" class="code" text-anchor="start">call log</text>
+<text x="622" y="716" class="meta" text-anchor="start">after the episode</text>
+</svg>

@@ -1,0 +1,7 @@
+notice_all score 0.196 [0.108, 0.266]
+notice_near_alarm score 0.679 [0.592, 0.767]
+isolate_alarm score 0.310 [0.232, 0.392]
+flush_alarm score 0.230 [0.170, 0.292]
+bayes_notices_only score 1.000 [1.000, 1.000]
+reference worse than doing nothing on 6 of 100: ['dev:21', 'dev:42', 'dev:43', 'dev:46', 'dev:52', 'dev:67']
+reference avoids 78.3% overall

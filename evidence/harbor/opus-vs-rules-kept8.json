@@ -1,0 +1,18 @@
+{
+ "scenarios": [
+  "dev:1",
+  "dev:13",
+  "dev:17",
+  "dev:18",
+  "dev:2",
+  "dev:21",
+  "dev:5",
+  "dev:9"
+ ],
+ "note": "ratio of sums of harm avoided vs the reference, on the 8 scenarios of the Harbor Opus run",
+ "scores": {
+  "notice within 3 pipes of the alarm": 0.38834864567988553,
+  "notice near the alarm + flush all response": 0.4790608335820672,
+  "Opus 5.5 via Harbor": 0.40502654241463226
+ }
+}

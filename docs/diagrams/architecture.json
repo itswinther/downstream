@@ -1,0 +1,28 @@
+{
+  "title": "Downstream / one evaluation run",
+  "tag": "Harbor on Modal",
+  "inputs": "a seed (dev, or test under a secret WATER_SALT) · EPA Net3 · 40 years of field surveys",
+  "alt": "The agent's container calls the environment's tools over MCP; the environment holds the hidden scenario and logs every call; a separate verifier replays the log in the real network and writes the reward.",
+  "rows": [
+    {"boxes": [
+      {"id": "agent", "title": "Agent container", "tech": "OpenCode · any model",
+       "lines": ["Desk files: the network and 40 field surveys", "Python sandbox: numpy, scipy, networkx", "No simulator, no internet except model APIs"]}
+    ]},
+    {"boxes": [
+      {"id": "env", "title": "Environment service", "tech": "MCP", "code": "water.mcp_server",
+       "children": [
+         {"title": "Episode", "code": "water.env", "lines": ["clock, 2 crews, lab delay", "hidden source and field state"]},
+         {"title": "World", "code": "water.world", "lines": ["Net3 on EPANET via WNTR", "the records' model for run_model"]}
+       ],
+       "footer": "13 tools · every call logged"}
+    ]},
+    {"boxes": [
+      {"id": "verifier", "title": "Verifier", "tech": "separate container", "code": "env.replay",
+       "lines": ["Replays the call log in the real network", "reward = max(-1, share of the harm avoided)"]}
+    ]}
+  ],
+  "edges": [
+    {"from": "agent", "to": "env", "label": "tool calls", "sub": "MCP over HTTP", "both": true},
+    {"from": "env", "to": "verifier", "label": "call log", "sub": "after the episode", "dashed": true}
+  ]
+}

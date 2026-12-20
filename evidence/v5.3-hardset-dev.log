@@ -1,0 +1,14 @@
+kept 58 of 100 (no shortcut avoids 60% of the do-nothing loss)
+  stop_early           all  score 0.000 [0.000, 0.000]
+  stop_early           kept score 0.000 [0.000, 0.000]
+  notice_all           all  score 0.196 [0.108, 0.266]
+  notice_all           kept score 0.230 [0.114, 0.317]
+  notice_near_alarm    all  score 0.679 [0.592, 0.767]
+  notice_near_alarm    kept score 0.357 [0.298, 0.413]
+  isolate_alarm        all  score 0.310 [0.232, 0.392]
+  isolate_alarm        kept score 0.113 [0.068, 0.155]
+  flush_alarm          all  score 0.230 [0.170, 0.292]
+  flush_alarm          kept score 0.157 [0.094, 0.222]
+  bayes_notices_only   all  score 1.000 [1.000, 1.000]
+  bayes_notices_only   kept score 1.000 [1.000, 1.000]
+  reference avoids 66.0% [56.9, 73.3] of the do-nothing loss on kept

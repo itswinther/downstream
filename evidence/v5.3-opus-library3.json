@@ -1,0 +1,231 @@
+{
+ "command": "python -m water.agent --model claude-opus-5-5 --variant library --seeds-file evidence/seeds/checks3.json --n 3 --max-usd 8",
+ "date": "20261117T023909Z",
+ "model": "claude-opus-5-5",
+ "variant": "library",
+ "effort": "high",
+ "split": "dev",
+ "score_ratio_of_sums": 0.7988716500915723,
+ "ci95": [
+  0.42109683071181014,
+  1.1430127095518312
+ ],
+ "spent_usd": 6.2,
+ "runs": [
+  {
+   "seed": "dev:1",
+   "avoided": 0.26069942709473537,
+   "loss": {
+    "total": 4009928.6910726386,
+    "exposure_mg": 3232172.6910726386,
+    "notice_person_hours": 194439,
+    "outage_person_hours": 0
+   },
+   "loss_nothing": 5423949.118982325,
+   "loss_reference": 2066003.0961650403,
+   "truth": [
+    "101",
+    7
+   ],
+   "alarm": 11,
+   "plan": {
+    "closed": [],
+    "flushes": [
+     [
+      "217",
+      11,
+      6
+     ],
+     [
+      "253",
+      12,
+      6
+     ],
+     [
+      "219",
+      17,
+      6
+     ],
+     [
+      "231",
+      18,
+      6
+     ],
+     [
+      "131",
+      24,
+      6
+     ],
+     [
+      "166",
+      24,
+      6
+     ]
+    ],
+    "notices": {
+     "247": 11,
+     "229": 11,
+     "239": 11,
+     "237": 11,
+     "213": 11,
+     "211": 11,
+     "255": 11,
+     "215": 13,
+     "217": 13
+    }
+   },
+   "end_hour": 48,
+   "end_reason": "horizon",
+   "turns": 61,
+   "python_calls": 24,
+   "model_runs": 5,
+   "seconds": 349.7,
+   "cost_usd": 1.7806
+  },
+  {
+   "seed": "dev:5",
+   "avoided": 0.267864894115147,
+   "loss": {
+    "total": 5585410.458664273,
+    "exposure_mg": 4619498.458664273,
+    "notice_person_hours": 197476,
+    "outage_person_hours": 22001
+   },
+   "loss_nothing": 7628934.077561801,
+   "loss_reference": 2811582.4867724413,
+   "truth": [
+    "103",
+    4
+   ],
+   "alarm": 7,
+   "plan": {
+    "closed": [
+     [
+      "247",
+      8,
+      12
+     ],
+     [
+      "291",
+      8,
+      23
+     ]
+    ],
+    "flushes": [
+     [
+      "215",
+      12,
+      3
+     ],
+     [
+      "253",
+      24,
+      2
+     ],
+     [
+      "219",
+      24,
+      2
+     ],
+     [
+      "243",
+      27,
+      2
+     ],
+     [
+      "219",
+      45,
+      3
+     ]
+    ],
+    "notices": {
+     "177": 7,
+     "247": 8,
+     "229": 8,
+     "239": 8,
+     "237": 8,
+     "213": 8,
+     "255": 8,
+     "251": 8,
+     "231": 17
+    }
+   },
+   "end_hour": 48,
+   "end_reason": "horizon",
+   "turns": 71,
+   "python_calls": 16,
+   "model_runs": 7,
+   "seconds": 467.3,
+   "cost_usd": 2.4389
+  },
+  {
+   "seed": "dev:13",
+   "avoided": 0.8954904527613667,
+   "loss": {
+    "total": 1191347.5463713086,
+    "exposure_mg": 109807.5463713085,
+    "notice_person_hours": 270385,
+    "outage_person_hours": 0
+   },
+   "loss_nothing": 11399413.525838254,
+   "loss_reference": 2468571.4676869772,
+   "truth": [
+    "206",
+    6
+   ],
+   "alarm": 7,
+   "plan": {
+    "closed": [],
+    "flushes": [
+     [
+      "217",
+      10,
+      3
+     ],
+     [
+      "215",
+      10,
+      3
+     ],
+     [
+      "217",
+      15,
+      3
+     ],
+     [
+      "219",
+      19,
+      2
+     ],
+     [
+      "225",
+      19,
+      2
+     ]
+    ],
+    "notices": {
+     "247": 7,
+     "253": 7,
+     "255": 7,
+     "251": 7,
+     "239": 7,
+     "229": 7,
+     "237": 7,
+     "213": 7,
+     "211": 7,
+     "209": 7,
+     "215": 9,
+     "217": 9,
+     "231": 14
+    }
+   },
+   "end_hour": 45,
+   "end_reason": "end_response",
+   "turns": 71,
+   "python_calls": 18,
+   "model_runs": 5,
+   "seconds": 393.8,
+   "cost_usd": 1.981
+  }
+ ]
+}

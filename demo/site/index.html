@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Downstream: a city's water, an alarm, and three AI models</title>
+<meta name="description" content="A contaminant is in a city's drinking water and a sensor has just alarmed. Watch a prepared response desk and three AI models respond, replayed from their real runs on EPA's Net3 network, modelled on Novato, California.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Downstream: a city's water, an alarm, and three AI models">
+<meta property="og:description" content="Who gets warned before the water reaches their taps? A prepared response desk against Claude Opus 5.5, GPT-6.2 Astra and Gemini 4 Carbon, replayed from their real runs.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two maps of a city's water network: the prepared desk has warned the homes in the contaminant's path; the AI model's homes are drinking it with no warning.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3C16 3 6 15 6 21a10 10 0 0 0 20 0C26 15 16 3 16 3z' fill='%237FB3DD'/%3E%3Ccircle cx='19' cy='21' r='4' fill='%235A32C3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="frame" id="frame">
+  <header class="top">
+    <div>
+      <h1>Downstream</h1>
+      <p>Someone has put a contaminant into the drinking water of a city of <strong>43,602 people</strong>, modelled on <strong>Novato, California</strong>, and a sensor has just alarmed. The same alarm went to <strong>a prepared response desk (left)</strong> and to <strong>three AI models</strong> (pick one on the right). Watch who gets warned before the water reaches their taps.</p>
+    </div>
+    <div class="pick">
+      <label for="scenario">Scenario</label>
+      <select id="scenario"></select>
+      <div class="feat" id="feat"></div>
+    </div>
+  </header>
+  <div id="key"></div>
+  <div class="duo">
+    <section class="side" id="left" aria-label="Reference desk"></section>
+    <section class="side" id="right" aria-label="AI model"></section>
+  </div>
+  <section class="strip" id="strip" aria-label="Every desk on this scenario"></section>
+  <div class="scrub" id="scrub">
+    <button class="play" id="play" aria-label="Pause"></button>
+    <div class="clock"><b id="hour"></b><span id="hsub"></span></div>
+    <div class="track" id="track"><input type="range" id="slider" min="0" max="48" step="any" aria-label="Time in hours"></div>
+  </div>
+  <div class="below">
+    <div class="acts" id="actsL"></div>
+    <div class="acts" id="actsR"></div>
+  </div>
+  <section class="grid" id="grid"></section>
+  <footer class="foot" id="foot"></footer>
+  <div class="tip" id="tip" role="tooltip"></div>
+</div>
+<script src="data/index.js"></script>
+<script src="js/map.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

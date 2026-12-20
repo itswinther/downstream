@@ -1,0 +1,471 @@
+[
+ {
+  "year": 1985,
+  "metered_demand_over_model": {
+   "NE": 1.319,
+   "NW": 0.996,
+   "SE": 1.209,
+   "SW": 0.748
+  },
+  "unverified_valves_found_closed": [
+   "229"
+  ]
+ },
+ {
+  "year": 1986,
+  "metered_demand_over_model": {
+   "NE": 1.03,
+   "NW": 0.974,
+   "SE": 0.854,
+   "SW": 1.133
+  },
+  "unverified_valves_found_closed": [
+   "231"
+  ]
+ },
+ {
+  "year": 1987,
+  "metered_demand_over_model": {
+   "NE": 1.034,
+   "NW": 0.999,
+   "SE": 0.935,
+   "SW": 1.001
+  },
+  "unverified_valves_found_closed": [
+   "135"
+  ]
+ },
+ {
+  "year": 1988,
+  "metered_demand_over_model": {
+   "NE": 1.24,
+   "NW": 1.057,
+   "SE": 1.012,
+   "SW": 1.092
+  },
+  "unverified_valves_found_closed": [
+   "135",
+   "315"
+  ]
+ },
+ {
+  "year": 1989,
+  "metered_demand_over_model": {
+   "NE": 1.098,
+   "NW": 1.012,
+   "SE": 0.94,
+   "SW": 0.693
+  },
+  "unverified_valves_found_closed": [
+   "109",
+   "243"
+  ]
+ },
+ {
+  "year": 1990,
+  "metered_demand_over_model": {
+   "NE": 0.857,
+   "NW": 0.878,
+   "SE": 0.983,
+   "SW": 0.886
+  },
+  "unverified_valves_found_closed": [
+   "135"
+  ]
+ },
+ {
+  "year": 1991,
+  "metered_demand_over_model": {
+   "NE": 0.725,
+   "NW": 1.246,
+   "SE": 1.127,
+   "SW": 0.721
+  },
+  "unverified_valves_found_closed": []
+ },
+ {
+  "year": 1992,
+  "metered_demand_over_model": {
+   "NE": 1.047,
+   "NW": 1.53,
+   "SE": 1.046,
+   "SW": 0.788
+  },
+  "unverified_valves_found_closed": []
+ },
+ {
+  "year": 1993,
+  "metered_demand_over_model": {
+   "NE": 0.592,
+   "NW": 1.192,
+   "SE": 0.822,
+   "SW": 0.817
+  },
+  "unverified_valves_found_closed": [
+   "135",
+   "191"
+  ]
+ },
+ {
+  "year": 1994,
+  "metered_demand_over_model": {
+   "NE": 0.765,
+   "NW": 1.353,
+   "SE": 1.136,
+   "SW": 0.946
+  },
+  "unverified_valves_found_closed": [
+   "229",
+   "231"
+  ]
+ },
+ {
+  "year": 1995,
+  "metered_demand_over_model": {
+   "NE": 0.997,
+   "NW": 0.673,
+   "SE": 0.634,
+   "SW": 0.882
+  },
+  "unverified_valves_found_closed": [
+   "135",
+   "191"
+  ]
+ },
+ {
+  "year": 1996,
+  "metered_demand_over_model": {
+   "NE": 1.396,
+   "NW": 1.273,
+   "SE": 0.87,
+   "SW": 1.35
+  },
+  "unverified_valves_found_closed": [
+   "191",
+   "315"
+  ]
+ },
+ {
+  "year": 1997,
+  "metered_demand_over_model": {
+   "NE": 0.757,
+   "NW": 1.062,
+   "SE": 1.456,
+   "SW": 0.956
+  },
+  "unverified_valves_found_closed": [
+   "315"
+  ]
+ },
+ {
+  "year": 1998,
+  "metered_demand_over_model": {
+   "NE": 1.582,
+   "NW": 1.265,
+   "SE": 1.244,
+   "SW": 0.797
+  },
+  "unverified_valves_found_closed": [
+   "103"
+  ]
+ },
+ {
+  "year": 1999,
+  "metered_demand_over_model": {
+   "NE": 1.016,
+   "NW": 0.88,
+   "SE": 1.615,
+   "SW": 1.072
+  },
+  "unverified_valves_found_closed": [
+   "135",
+   "315"
+  ]
+ },
+ {
+  "year": 2000,
+  "metered_demand_over_model": {
+   "NE": 0.698,
+   "NW": 1.15,
+   "SE": 1.161,
+   "SW": 1.034
+  },
+  "unverified_valves_found_closed": [
+   "129"
+  ]
+ },
+ {
+  "year": 2001,
+  "metered_demand_over_model": {
+   "NE": 0.914,
+   "NW": 0.96,
+   "SE": 0.793,
+   "SW": 1.058
+  },
+  "unverified_valves_found_closed": [
+   "315"
+  ]
+ },
+ {
+  "year": 2002,
+  "metered_demand_over_model": {
+   "NE": 1.453,
+   "NW": 1.778,
+   "SE": 0.977,
+   "SW": 0.915
+  },
+  "unverified_valves_found_closed": []
+ },
+ {
+  "year": 2003,
+  "metered_demand_over_model": {
+   "NE": 1.525,
+   "NW": 0.95,
+   "SE": 1.175,
+   "SW": 1.135
+  },
+  "unverified_valves_found_closed": [
+   "135"
+  ]
+ },
+ {
+  "year": 2004,
+  "metered_demand_over_model": {
+   "NE": 0.873,
+   "NW": 0.654,
+   "SE": 0.735,
+   "SW": 1.051
+  },
+  "unverified_valves_found_closed": [
+   "109"
+  ]
+ },
+ {
+  "year": 2005,
+  "metered_demand_over_model": {
+   "NE": 0.802,
+   "NW": 0.905,
+   "SE": 1.5,
+   "SW": 1.233
+  },
+  "unverified_valves_found_closed": [
+   "129"
+  ]
+ },
+ {
+  "year": 2006,
+  "metered_demand_over_model": {
+   "NE": 0.805,
+   "NW": 0.733,
+   "SE": 1.461,
+   "SW": 0.689
+  },
+  "unverified_valves_found_closed": [
+   "245"
+  ]
+ },
+ {
+  "year": 2007,
+  "metered_demand_over_model": {
+   "NE": 1.18,
+   "NW": 1.03,
+   "SE": 0.834,
+   "SW": 1.12
+  },
+  "unverified_valves_found_closed": []
+ },
+ {
+  "year": 2008,
+  "metered_demand_over_model": {
+   "NE": 0.861,
+   "NW": 0.907,
+   "SE": 1.077,
+   "SW": 1.061
+  },
+  "unverified_valves_found_closed": [
+   "103",
+   "191"
+  ]
+ },
+ {
+  "year": 2009,
+  "metered_demand_over_model": {
+   "NE": 0.924,
+   "NW": 1.252,
+   "SE": 1.451,
+   "SW": 1.1
+  },
+  "unverified_valves_found_closed": []
+ },
+ {
+  "year": 2010,
+  "metered_demand_over_model": {
+   "NE": 1.005,
+   "NW": 0.998,
+   "SE": 1.214,
+   "SW": 0.889
+  },
+  "unverified_valves_found_closed": [
+   "133"
+  ]
+ },
+ {
+  "year": 2011,
+  "metered_demand_over_model": {
+   "NE": 1.41,
+   "NW": 0.823,
+   "SE": 1.167,
+   "SW": 0.545
+  },
+  "unverified_valves_found_closed": [
+   "109",
+   "245"
+  ]
+ },
+ {
+  "year": 2012,
+  "metered_demand_over_model": {
+   "NE": 1.063,
+   "NW": 0.855,
+   "SE": 0.83,
+   "SW": 1.139
+  },
+  "unverified_valves_found_closed": [
+   "129"
+  ]
+ },
+ {
+  "year": 2013,
+  "metered_demand_over_model": {
+   "NE": 1.054,
+   "NW": 0.947,
+   "SE": 0.982,
+   "SW": 0.787
+  },
+  "unverified_valves_found_closed": [
+   "103"
+  ]
+ },
+ {
+  "year": 2014,
+  "metered_demand_over_model": {
+   "NE": 1.432,
+   "NW": 0.87,
+   "SE": 1.207,
+   "SW": 1.063
+  },
+  "unverified_valves_found_closed": []
+ },
+ {
+  "year": 2015,
+  "metered_demand_over_model": {
+   "NE": 0.789,
+   "NW": 1.097,
+   "SE": 0.882,
+   "SW": 1.034
+  },
+  "unverified_valves_found_closed": []
+ },
+ {
+  "year": 2016,
+  "metered_demand_over_model": {
+   "NE": 0.94,
+   "NW": 1.355,
+   "SE": 0.867,
+   "SW": 0.7
+  },
+  "unverified_valves_found_closed": []
+ },
+ {
+  "year": 2017,
+  "metered_demand_over_model": {
+   "NE": 1.376,
+   "NW": 0.854,
+   "SE": 1.049,
+   "SW": 1.393
+  },
+  "unverified_valves_found_closed": [
+   "60"
+  ]
+ },
+ {
+  "year": 2018,
+  "metered_demand_over_model": {
+   "NE": 1.111,
+   "NW": 1.32,
+   "SE": 1.26,
+   "SW": 1.005
+  },
+  "unverified_valves_found_closed": [
+   "191"
+  ]
+ },
+ {
+  "year": 2019,
+  "metered_demand_over_model": {
+   "NE": 0.868,
+   "NW": 1.632,
+   "SE": 0.965,
+   "SW": 0.918
+  },
+  "unverified_valves_found_closed": [
+   "231",
+   "243"
+  ]
+ },
+ {
+  "year": 2020,
+  "metered_demand_over_model": {
+   "NE": 0.905,
+   "NW": 0.622,
+   "SE": 0.753,
+   "SW": 1.144
+  },
+  "unverified_valves_found_closed": [
+   "133",
+   "245"
+  ]
+ },
+ {
+  "year": 2021,
+  "metered_demand_over_model": {
+   "NE": 0.701,
+   "NW": 1.354,
+   "SE": 0.774,
+   "SW": 1.404
+  },
+  "unverified_valves_found_closed": [
+   "135"
+  ]
+ },
+ {
+  "year": 2022,
+  "metered_demand_over_model": {
+   "NE": 1.185,
+   "NW": 0.654,
+   "SE": 1.071,
+   "SW": 1.157
+  },
+  "unverified_valves_found_closed": []
+ },
+ {
+  "year": 2023,
+  "metered_demand_over_model": {
+   "NE": 0.773,
+   "NW": 0.838,
+   "SE": 0.533,
+   "SW": 1.502
+  },
+  "unverified_valves_found_closed": []
+ },
+ {
+  "year": 2024,
+  "metered_demand_over_model": {
+   "NE": 0.809,
+   "NW": 0.839,
+   "SE": 1.434,
+   "SW": 1.46
+  },
+  "unverified_valves_found_closed": []
+ }
+]

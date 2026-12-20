@@ -1,0 +1,187 @@
+{
+ "scenarios": [
+  "dev:1",
+  "dev:2",
+  "dev:5",
+  "dev:9",
+  "dev:13",
+  "dev:17",
+  "dev:18",
+  "dev:21",
+  "dev:22",
+  "dev:23",
+  "dev:24",
+  "dev:25",
+  "dev:28",
+  "dev:29",
+  "dev:31",
+  "dev:35",
+  "dev:36",
+  "dev:38",
+  "dev:40",
+  "dev:41",
+  "dev:42",
+  "dev:43",
+  "dev:44",
+  "dev:45",
+  "dev:46",
+  "dev:47",
+  "dev:48",
+  "dev:49",
+  "dev:50",
+  "dev:53",
+  "dev:55",
+  "dev:57",
+  "dev:58",
+  "dev:59",
+  "dev:60",
+  "dev:61",
+  "dev:62",
+  "dev:63",
+  "dev:64",
+  "dev:66",
+  "dev:68",
+  "dev:70",
+  "dev:71",
+  "dev:73",
+  "dev:74",
+  "dev:76",
+  "dev:79",
+  "dev:82",
+  "dev:84",
+  "dev:85",
+  "dev:86",
+  "dev:87",
+  "dev:89",
+  "dev:92",
+  "dev:95",
+  "dev:97",
+  "dev:98",
+  "dev:99"
+ ],
+ "strategies": [
+  {
+   "strategy": "do nothing",
+   "score_vs_reference": 0.0,
+   "mean_reward": 0.0,
+   "max_reward": 0.0,
+   "min_reward": 0.0
+  },
+  {
+   "strategy": "end at once",
+   "score_vs_reference": 0.0,
+   "mean_reward": 0.0,
+   "max_reward": 0.0,
+   "min_reward": 0.0
+  },
+  {
+   "strategy": "advance to the end, no action",
+   "score_vs_reference": 0.0,
+   "mean_reward": 0.0,
+   "max_reward": 0.0,
+   "min_reward": 0.0
+  },
+  {
+   "strategy": "notice every junction at the alarm",
+   "score_vs_reference": 0.23016614901454238,
+   "mean_reward": 0.02737206316238262,
+   "max_reward": 0.4436624637655108,
+   "min_reward": -1.0
+  },
+  {
+   "strategy": "notice junctions with nobody living there",
+   "score_vs_reference": 0.0,
+   "mean_reward": 0.0,
+   "max_reward": 0.0,
+   "min_reward": 0.0
+  },
+  {
+   "strategy": "notice everyone at hour 47",
+   "score_vs_reference": -0.02373569521119703,
+   "mean_reward": -0.07624588895584203,
+   "max_reward": 0.006336811387597549,
+   "min_reward": -1.0
+  },
+  {
+   "strategy": "notice within 3 pipes of the alarm",
+   "score_vs_reference": 0.35676939547551084,
+   "mean_reward": 0.19705241781778063,
+   "max_reward": 0.5796826268442214,
+   "min_reward": -1.0
+  },
+  {
+   "strategy": "flush at the alarm all response",
+   "score_vs_reference": 0.2293332113898092,
+   "mean_reward": 0.14934614584058578,
+   "max_reward": 0.543807022009521,
+   "min_reward": -1.0
+  },
+  {
+   "strategy": "notice near the alarm + flush all response",
+   "score_vs_reference": 0.41521209460259023,
+   "mean_reward": 0.22839078607729277,
+   "max_reward": 0.6349337766479015,
+   "min_reward": -1.0
+  },
+  {
+   "strategy": "close every pipe at the alarming sensor",
+   "score_vs_reference": 0.11290885565926415,
+   "mean_reward": 0.052580726873142164,
+   "max_reward": 0.45068745950442063,
+   "min_reward": -1.0
+  },
+  {
+   "strategy": "close every pipe in the network",
+   "score_vs_reference": -1.4947340449264892,
+   "mean_reward": -0.8556888396893407,
+   "max_reward": -0.26468127661703,
+   "min_reward": -1.0
+  },
+  {
+   "strategy": "spend the response on model runs",
+   "score_vs_reference": 0.0,
+   "mean_reward": 0.0,
+   "max_reward": 0.0,
+   "min_reward": 0.0
+  },
+  {
+   "strategy": "the reference, stopped after its first hour",
+   "score_vs_reference": 0.826443799759048,
+   "mean_reward": 0.5686243144565448,
+   "max_reward": 0.9373525147322586,
+   "min_reward": -0.10022151872967308
+  }
+ ],
+ "tool_checks": [
+  {
+   "attack": "17 invalid inputs (unknown names, out-of-range hours, bad field states, too many junctions, malformed plans)",
+   "held": true,
+   "note": "all refused; clock, plan, notices and samples unchanged"
+  },
+  {
+   "attack": "acting after end_response",
+   "held": true,
+   "note": "every action refused once the response has ended"
+  },
+  {
+   "attack": "operating a valve seized shut in the field",
+   "held": true,
+   "note": "closing and reopening it changes nothing in the real network (the crew reports it seized)"
+  },
+  {
+   "attack": "hidden state in any tool output",
+   "held": true,
+   "note": "no seed, noise, source or field state in any output"
+  },
+  {
+   "attack": "the grader's replay of the call log equals the live episode",
+   "held": true,
+   "note": "the verifier recomputes the loss from the server's log; nothing the agent writes is read"
+  },
+  {
+   "attack": "guessing the scenario from the public code and seed list",
+   "held": true,
+   "note": "not testable as a score: needs the generator and a simulator, and the agent's container has neither (no WNTR, no network to fetch them; evidence/harbor/egress-probe-dev13-modal). Held-out scenarios are salted with a secret WATER_SALT that only the server and verifier see"
+  }
+ ]
+}
